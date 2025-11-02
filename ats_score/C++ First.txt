@@ -1,0 +1,607 @@
+#include <iostream>
+using namespace std;
+
+class kit_int{
+  
+  
+  private:
+    int num;
+    
+  public:
+      kit_int(){
+      cout << "object is created"<<endl;
+    }
+    
+    void add(int val){
+      this->num += val;
+    }
+    
+    int get(){
+      return this->num;
+    }
+  
+};
+
+int main() 
+{
+    kit_int num;
+    num.add(10);
+    cout << num.get();
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#include <iostream>
+using namespace std;
+
+class counter{
+  
+  
+  private:
+    int even_count;
+    int odd_count;
+    
+  public:
+      counter(){
+      cout << "object is created"<<endl;
+      this-> even_count=0;
+      this->odd_count=0;
+    }
+    
+    void add(int val){
+      // this->num += val;
+      
+      if(val%2 ==0){
+        even_count++;
+      }else{
+        odd_count++;
+      }
+    }
+    
+    int get_even(){
+      return this->even_count;
+    }
+    
+    int get_odd(){
+      return this->odd_count;
+    }
+  
+};
+
+int main() 
+{
+    counter x;
+    x.add(10);
+    x.add(15);
+    x.add(12);
+    x.add(20);
+    
+    cout << x.get_even()<<endl; //3
+    cout << x.get_odd()<<endl; //1
+    
+    return 0;
+}
+
+
+
+
+#include <iostream>
+using namespace std;
+
+class number{
+  
+  
+  private:
+    int num;
+    
+  public:
+      number(){
+      cout << "object is created"<<endl;
+      // this-> even_count=0;
+      // this->odd_count=0;
+      
+      this->num = 0;
+    }
+    
+    void set(int val){
+      // this->num += val;
+      this->num = val;
+    }
+    
+    int next(){
+      this->num++;
+      return this->num;
+    }
+  
+};
+
+int main() 
+{
+    number n;
+    n.set(10);
+    
+    cout << n.next()<<endl; //3
+    cout << n.next()<<endl; //1
+    
+    n.set(5);
+    cout << n.next() <<endl;
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+
+#include <iostream>
+#include <vector>
+using namespace std;
+
+class points{
+  
+  
+  private:
+    vector<int> v1;
+    
+  public:
+      points(){
+      cout << "object is created"<<endl;
+      // this-> even_count=0;
+      // this->odd_count=0;
+      
+      this->v1 = {};
+    }
+    
+    void add(int val){
+      // this->num += val;
+      this->v1.push_back(val);
+    }
+    
+    void print(){
+      // int val = this->num;
+      // this->num += 1;
+      // return val;
+      
+      for (int i = 0; i < v1.size(); i++){
+        cout << v1[i] << " ";
+
+	if(i<v1.size()-1){
+	  cout << ",";
+      	}
+      cout << endl;
+    }
+  
+};
+
+int main() 
+{
+    points p;
+    p.add(10);
+    p.print(); //[10]
+    
+    
+    p.add(20);
+    p.add(30);
+    
+    
+    p.print(); //[10,20,30]
+     //1
+
+    return 0;
+}
+
+
+
+
+
+
+#include <iostream>
+#include <vector>
+using namespace std;
+
+class points{
+  
+  
+  private:
+    // vector<int> v1;
+    int nums[10]={};
+    int i;
+    
+  public:
+      points(){
+      cout << "object is created"<<endl;
+      // this-> even_count=0;
+      // this->odd_count=0;
+      
+      // this->nums[] = {};
+      this->i = 0;
+    }
+    
+    void add(int val){
+      // this->num += val;
+      this->nums[i] = val;
+      i++;
+    }
+    
+    void print(){
+      // int val = this->num;
+      // this->num += 1;
+      // return val;
+      
+      for (int j = 0; j < i; j++){
+        cout << nums[j] << " ";
+      }
+      cout << endl;
+    }
+  
+};
+
+int main() 
+{
+    points p;
+    p.add(10);
+    p.print(); //[10]
+    
+    
+    p.add(20);
+    p.add(30);
+    
+    
+    p.print(); //[10,20,30]
+     //1
+
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+
+#include <iostream>
+#include <vector>
+using namespace std;
+
+class points{
+  
+  
+  private:
+    // vector<int> v1;
+    int nums[100]={};
+    int size;
+    int maxsize;
+    int increment;
+    
+  public:
+      points(){
+      cout << "object is created"<<endl;
+      // this-> even_count=0;
+      // this->odd_count=0;
+      
+      // this->nums[] = {};
+      this->size = 0;
+      this->maxsize = 100;
+      this->increment = 10;
+    }
+    
+    void add(int val){
+      
+      // this->num += val;
+      if(size<maxsize){
+         this->nums[size] = val;
+         this->size++;  
+      }else{
+        int brr[this->size+this->increment];
+        for(int i=0;i<size;i++){
+          brr[i] = nums[i];
+          this->brr[size] = val;
+          this->size++; 
+        }
+        
+        this->maxsize += increment;
+        
+      }
+
+    }
+    
+    void print(){
+      // int val = this->num;
+      // this->num += 1;
+      // return val;
+      
+      if(size<maxsize){
+        cout <<"[";
+        for (int j = 0; j < size; j++){
+          cout << nums[j];
+        }
+        // if(size<)
+        
+        cout <<"]";
+      }
+      
+
+      cout << endl;
+    }
+  
+};
+
+int main() 
+{
+    points p;
+    p.add(10);
+    p.print(); //[10]
+    
+    
+    p.add(20);
+    p.add(30);
+    
+    
+    p.print(); //[10,20,30]
+     //1
+
+    return 0;
+}
+
+
+
+
+
+
+
+STACK ::
+
+
+
+#include <iostream>
+#include <vector>
+using namespace std;
+
+class stack{
+  
+  
+  private:
+    // vector<int> v1;
+    int* nums;
+    int size;
+    int maxsize; //5
+    int increment;// stack overflow
+    
+  public:
+      stack(int max){
+      cout << "object is created"<<endl;
+      
+      // this->nums[] = {};
+      this->size = 0;
+      this->maxsize = max;
+      nums = new int[maxsize];
+      // this->increment = 10;
+    }
+    
+    void push(int val){
+      
+      // this->num += val;
+      if(size == maxsize){
+        cout <<"Stack overflow" << endl;
+        return;
+      }
+      
+      
+      this->nums[size] = val;
+      this->size++;  
+
+          
+      }
+    
+    int peek(){
+      // int val = this->num;
+      // this->num += 1;
+      // return val;
+      
+      if(size == 0){
+        cout << "stack underflow" << endl;
+        return 0;
+      }
+      
+      return nums[size-1];
+      
+    }
+    
+    int pop(){
+      if(size == 0){
+        cout << "stack underflow" << endl;
+        return 0;
+      }
+      int val = nums[size-1];
+      size--;
+      return val;
+    }
+  
+};
+
+int main() 
+{
+    stack s(5);
+    s.push(10);
+    s.push(20);
+    s.push(30);
+    
+    cout <<s.peek() <<endl; //30;
+    cout <<s.pop() <<endl; //30
+
+    return 0;
+}
+
+
+
+QUEUE ::
+
+
+#include <iostream>
+#include <vector>
+using namespace std;
+
+class queue{
+  
+  
+  private:
+    int* nums;
+    int size;
+    int maxsize; 
+    int tail;
+    
+  public:
+      queue(int max){
+      cout << "object is created"<<endl;
+      
+      this->size = 0;
+      this->tail = 0;
+      this->maxsize = max;
+      nums = new int[maxsize];
+
+    }
+    
+    void enque(int val){
+      
+      if(size == maxsize){
+        cout <<"Queue overflow" << endl;
+        return;
+      }
+      
+      
+      this->nums[size] = val;
+      this->size++;  
+
+          
+      }
+    
+    int deque(){
+      if(size == 0){
+        cout << "queue underflow" << endl;
+        return 0;
+      }
+      int val = nums[tail];
+      tail++;
+      return val;
+    }
+  
+};
+
+int main() 
+{
+    queue q(5);
+    q.enque(10);
+    q.enque(20);
+    q.enque(30);
+    
+    cout <<q.deque() <<endl; //10;
+    cout <<q.deque() <<endl; //20
+
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+
+#include <iostream>
+#include <vector>
+using namespace std;
+
+class queue{
+  
+  
+  private:
+    int* nums;
+    int size;
+    int maxsize; 
+    int tail;
+    
+  public:
+      queue(int max){
+      cout << "object is created"<<endl;
+      
+      this->size = 0;
+      this->tail = 0;
+      this->maxsize = max;
+      nums = new int[maxsize];
+
+    }
+    
+    void enque(int val){
+      
+      if(size == maxsize){
+        cout <<"Queue overflow" << endl;
+        return;
+      }
+      
+      
+      this->nums[size] = val;
+      this->size++;  
+
+          
+      }
+    
+    int deque(){
+      if(size == 0){
+        cout << "queue underflow" << endl;
+        return 0;
+      }
+      int val = nums[tail];
+      tail++;
+      return val;
+    }
+  
+};
+
+int main() 
+{
+    queue q(5);
+    q.enque(10);
+    q.enque(20);
+    q.enque(30);
+    
+    cout <<q.deque() <<endl; //10;
+    cout <<q.deque() <<endl; //20
+
+    return 0;
+}
+
+rjq-rxyb-whe
+
+
+
+
+
+
+
+
+
+

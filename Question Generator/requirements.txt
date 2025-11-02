@@ -1,0 +1,16 @@
+# Core Framework
+streamlit==1.40.0
+
+# AI / Gemini
+google-generativeai==0.8.3
+python-dotenv==1.0.1
+
+# Resume Text Extraction
+PyPDF2==3.0.1
+docx2txt==0.8
+
+# Data Handling (optional, used in Inter.py)
+pandas==2.2.2
+
+# Utility
+requests==2.31.0

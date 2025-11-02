@@ -1,0 +1,61 @@
+resume_extractor.py → focused only on extracting text from PDF/DOCX.
+
+skill_extractor.py → focused only on extracting skills.
+
+app.py → Streamlit UI for uploading resumes.
+
+admin.py → Admin panel for viewing resumes/skills
+
+
+
+
+
+
+
+
+
+
+app.py
+
+
+import streamlit as st
+import os
+from resume_extractor import process_resume
+from skill_extractor import extract_skills
+from database import save_resume
+
+# ---------- Streamlit UI ----------
+st.set_page_config(page_title="AI Resume Analyzer", layout="centered")
+st.title("📄 AI Resume Analyzer")
+
+uploaded_file = st.file_uploader(
+    "Upload a Resume", type=["pdf", "docx", "txt", "png", "jpg", "jpeg"]
+)
+
+if uploaded_file:
+    file_path = os.path.join("uploads", uploaded_file.name)
+    os.makedirs("uploads", exist_ok=True)
+
+    # Save uploaded file
+    with open(file_path, "wb") as f:
+        f.write(uploaded_file.getbuffer())
+
+    # Process resume → extract structured info
+sections = process_resume(file_path)
+
+# Extract skills
+skills = extract_skills(sections["raw_text"])
+skills_str = ", ".join(skills)
+
+# Save everything to DB
+save_resume(
+    filename=uploaded_file.name,
+    name=sections["name"],
+    email=sections["email"],
+    phone=sections["phone"],
+    skills=skills_str,
+    sections=sections
+)
+
+
+st.success("✅ Resume processed and saved to database!")

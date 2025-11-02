@@ -1,0 +1,2 @@
+Linkedlin_Scrapper Logic
+Selenium's primary role in web scraping is to automate browser actions to extract data from dynamic websites. It controls a browser like a human user, interacting with elements, rendering JavaScript, and handling dynamic content that simpler scrapers cannot access. This allows for the extraction of data from complex scenarios, such as e-commerce product listings or social media feeds, by simulating user interactions like clicking, scrolling, and filling forms. 

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="a6d19543-2020-470b-9aae-337a3e011683" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Bulk_Resume_Analysis" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/.idea/Job_Search.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/Info.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/Scheduler.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/companies.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/core/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/core/db.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/db_utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/job_portals.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/job_search.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/jobs.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/jobs/job_search.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/linkedin_scraper.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/suggestions.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Job_Search/webdriver_utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Question Generator/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Question Generator/Inter.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Question Generator/InterviewPage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Question Generator/QuestionGenerator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Question Generator/check_env.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Question Generator/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/C++ First.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/README.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/database.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/doccano_to_hf.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/init.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/labeled_resumes.jsonl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/preclean_text.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/prepare_for_doccano.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/resume_extractor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/resume_extractor.py → focused only.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/resumes.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/skill_extractor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/skills.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/uploads/CV-Template-01.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/uploads/Infosys.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/uploads/JD For analyst.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/uploads/JD_34.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/uploads/KIT_Resume -Shruti_Powar.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/uploads/KIT_Resume_Shruti_Powar.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/uploads/KIT_Resume_Shuti_Powar_CSE_DS.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/uploads/MTeck_s_Resume (2).pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/uploads/MTeck_s_Resume (3).pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/uploads/MTeck_s_Resume (4).pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/uploads/MTeck_s_Resume (8).pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/uploads/New Text Document (2).txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/uploads/New Text Document (3).txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/uploads/New Text Document.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/uploads/New Text Document.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/uploads/Shruti's Resume.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/uploads/Temp_resume (1).pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/uploads/Temp_resume.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ats_score/validate_annotations.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main/Home_Page/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main/Home_Page/app_pages/home.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main/Home_Page/app_pages/recruiter_dashboard.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main/Home_Page/app_pages/recruiter_login.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main/Home_Page/app_pages/user_dashboard.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main/Home_Page/app_pages/user_login.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main/Home_Page/utils/assets.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main/Home_Page/utils/auth.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Bulk_Resume_Analysis/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/Bulk_Resume_Analysis/app.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Bulk_Resume_Analysis/modules/ats_score.py" beforeDir="false" afterPath="$PROJECT_DIR$/Bulk_Resume_Analysis/modules/ats_score.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Bulk_Resume_Analysis/modules/utils.py" beforeDir="false" afterPath="$PROJECT_DIR$/Bulk_Resume_Analysis/modules/utils.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Bulk_Resume_Analysis/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/Bulk_Resume_Analysis/requirements.txt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3
+}]]></component>
+  <component name="ProjectId" id="34uXM9gd8a0Lo3Tsoud2b2DmGgX" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-0509580d9d50-746f403e7f0c-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-241.14494.241" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a6d19543-2020-470b-9aae-337a3e011683" name="Changes" comment="" />
+      <created>1762064379949</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762064379949</updated>
+    </task>
+    <servers />
+  </component>
+</project>
